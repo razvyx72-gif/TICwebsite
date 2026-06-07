@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DM.ro</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin: 0;
+        }
+        header {
+            background-color: rgb(255, 115, 0);
+            color: white;
+            padding: 20px;
+            position: relative;
+        }
+       .contact {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            font-size: 14px;
+            text-align: right;
+        }
+        .dark-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+ 
+.dark-btn:hover {
+    background-color: rgb(255, 115, 0);
+}
+ 
+        .banner {
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid rgb(255, 115, 0);
+            background-color: white;
+            border-radius: 10px;
+        }
+        .reduceri {
+            margin: 20px;
+            padding: 15px;
+            background-color: red;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+       .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+        .cerc {
+            width: 150px;
+            height: 150px;
+            border: 2px solid rgb(255, 115, 0);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            font-weight: bold;
+        }
+        .cerc:hover {
+            background-color: rgb(255, 115, 0);
+            color: white;
+            cursor: pointer;
+        }
+        footer {
+            margin-top: 40px;
+            padding: 10px;
+            border-top: 2px solid black;
+        }
+        .dark {
+    background-color: #222;
+    color: white;
+}
+ 
+.dark .banner,
+.dark .cerc,
+.dark .reduceri {
+    background-color: #333;
+    color: white;
+}
+ 
+.dark footer {
+    border-top: 2px solid white;
+}
+        @media (max-width: 900px) {
+    .container {
+        gap: 15px;
+    }
+    .cerc {
+        width: 120px;
+        height: 120px;
+    }
+    .reduceri {
+        font-size: 16px;
+    }
+}
+@media (max-width: 600px) {
+
+    header {
+        padding: 30px 10px;
+    }
+ 
+    .contact {
+        position: static;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .cerc {
+        width: 140px;
+        height: 140px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    .banner h2 {
+        font-size: 20px;
+    }
+    .reduceri {
+        font-size: 14px;
+    }
+}
+@media (min-width: 1200px) {
+    .cerc {
+        width: 180px;
+        height: 180px;
+        font-size: 20px;
+    }
+    .banner {
+        margin-left: 200px;
+        margin-right: 200px;
+    }
+    .reduceri {
+        margin-left: 200px;
+        margin-right: 200px;
+    }
+}
+    </style>
+</head>
+<body>
+ 
+<header>
+    <div class="contact">
+        Tiktok: @DM_romania<br>
+        Instagram: @DM_romania
+    </div>
+    <h1>DM.ro</h1>
+</header>
+<button onclick="schimbaTema()" class="dark-btn">
+        Dark Mode
+    </button>
+ 
+<div class="banner">
+    <h2>Mereu avantajos</h2>
+</div>
+<div class="reduceri">
+    🔥 REDUCERI 🔥 <br>
+    până la -40% la produse de damă <br>
+    și -30% la produse de bărbați!
+</div>
+ 
+<div class="container">
+    <div class="cerc">garanție</div>
+    <div class="cerc">prețuri mici</div>
+    <div class="cerc">informații</div>
+</div>
+<footer>
+    <p>© 2026 DM.ro</p>
+</footer>
+<script>
+function schimbaTema() {
+    document.body.classList.toggle("dark");
+}
+</script>
+ 
+</body>
+</html>
